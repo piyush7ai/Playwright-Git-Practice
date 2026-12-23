@@ -5,4 +5,8 @@ test('Verify login page', async ({ page }) => {
 
     await expect(page).toHaveTitle(/Example/);
 });
-sdadadaad
+test('Verify checkout page', async ({ page }) => {
+    await page.goto('https://example.com');
+
+    await expect(page).toHaveURL(/example.com/);
+});
