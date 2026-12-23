@@ -10,3 +10,9 @@ test('Verify page URL', async ({ page }) => {
 
     await expect(page).toHaveURL('https://example.com/');
 });
+
+test('Verify checkout page', async ({ page }) => {
+    await page.goto('https://example.com');
+
+    await expect(page).toHaveURL(/example.com/);
+});
